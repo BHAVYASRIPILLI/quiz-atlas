@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#132c3a"><title>Prelims Atlas | TGPSC Group 1</title>
+<link rel="stylesheet" href="styles.css"><script defer src="config.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brand"><div class="brandmark">PA</div><div><strong>Prelims Atlas</strong><small>TGPSC GROUP 1</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="navigation">
+    <button data-view="home" class="nav-link active"><span class="nav-icon">▦</span>Overview</button>
+    <button data-view="topics" class="nav-link"><span class="nav-icon">▤</span>Topic practice</button>
+    <button data-view="review" class="nav-link"><span class="nav-icon">↻</span>Review & revise</button>
+    <button data-view="manage" class="nav-link"><span class="nav-icon">＋</span>Question bank</button>
+  </nav>
+  <div class="side-bottom"><div class="side-label">YOUR STUDY PROGRESS</div><div class="side-progress"><span id="sidePercent">0%</span><small id="sideCount">0 / 0</small></div><div class="progress-track"><div id="sideBar" class="progress-fill"></div></div><small class="side-note">Progress is saved on this device.</small></div>
+</aside>
+<div class="main">
+<header class="topbar"><div class="breadcrumbs"><span>Study workspace</span><span class="crumb-slash">/</span><strong id="crumb">Overview</strong></div><div class="top-actions"><button class="button small secondary" id="importShortcut">＋ Add questions</button></div></header>
+<main id="content" aria-live="polite"><div class="loading"><strong>Opening your study workspace…</strong></div></main>
+<footer class="footer">Prelims Atlas · Personal study workspace</footer>
+</div></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="modal"><div id="modalContent"></div></dialog>
+<input id="bankFile" type="file" accept=".json,application/json" multiple hidden>
+<input id="pdfFile" type="file" accept=".pdf,application/pdf" multiple hidden>
+<input id="backupFile" type="file" accept=".json,application/json" hidden>
+</body>
+</html>
